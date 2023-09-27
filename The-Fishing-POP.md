@@ -1,1 +1,0 @@
-[Screenshot 2023-09-27 140720](https://github.com/PanatKaewlangka/17/assets/141800070/41534aea-2cbf-4cc1-8626-c580b8bc10bf)
