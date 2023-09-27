@@ -10,5 +10,6 @@
 ![Screenshot 2023-09-27 145536](https://github.com/PanatKaewlangka/17/assets/82720850/538674ea-9a81-49c4-8cd4-996333e7913a)
 ด่านที่3
 
-เมื่อถึงแล้ว จะมีปุ่มต่างๆ ขึ้นมา
+เมื่อถึงแล้ว จะมีปุ่มต่างๆ ขึ้นมาดังนี้
 
+![Screenshot 2023-09-27 145727](https://github.com/PanatKaewlangka/17/assets/82720850/eda4ae09-6caa-4b83-8d8d-92128c251238)
