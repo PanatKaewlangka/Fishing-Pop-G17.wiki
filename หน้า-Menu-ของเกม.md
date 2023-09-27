@@ -2,7 +2,7 @@
 
 > ลิ้งก์ของเกม [https://scratch.mit.edu/projects/892624614](full-URL-of-wiki-page)
 
-ภาพหน้าเริ่มเกม [Screenshot 2023-09-27 140720][https://github.com/PanatKaewlangka/17/assets/141800070/5945c4f8-2320-4cb8-9b45-4de45e1b029a]
+ภาพหน้าเริ่มเกม ![Screenshot 2023-09-27 140720](https://github.com/PanatKaewlangka/17/assets/141800070/5945c4f8-2320-4cb8-9b45-4de45e1b029a)
 > > เมื่อกด Start โดยการใช้เมาส์คลิก จะเป็นการเริ่มเกมและหากกด Restart จะเป็นการเริ่มเกมโดย set point และ exp เป็น 0
 ***
 
