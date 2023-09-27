@@ -12,5 +12,5 @@
 
 > ลิ้งก์ของเกม https://o365cmu-my.sharepoint.com/:u:/g/personal/thipwarin_s_cmu_ac_th/ESOEFlr2hnFOhzndTvb9gqMBWs1HCtzyWsSenGkkFb_CMw?e=DiZdAG
 
-ภาพหน้าเริ่มเกม ![Screenshot 2023-09-27 142625](https://github.com/PanatKaewlangka/17/assets/141800070/6b7072a2-65be-4855-936c-e3934a4afef9))
+ภาพหน้าเริ่มเกม ![Screenshot 2023-09-27 142625](https://github.com/PanatKaewlangka/17/assets/141800070/6b7072a2-65be-4855-936c-e3934a4afef9)
 > > โดยในการเริ่มเกมจะเป็นการทำมือเป็นรูป Ok เพิ่มเริ่มเกม แต่ในส่วนของ Restart จะเป็นการคลิกเมาส์
